@@ -1,8 +1,8 @@
 # the-clockmakers-attic
 
 [![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
-[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/yuzzally/the-clockmakers-attic/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
-[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/yuzzally/the-clockmakers-attic/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/yuzzally/clockmakers-attic/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/yuzzally/clockmakers-attic/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 THE CLOCKMAKER'S ATTIC — an original point-and-click adventure for make.fun's `best-point-and-click-game-20261206-2000` bounty ($100). You are Wren, apprentice to Old Tobin. The town clock stopped at midnight, and it must tick again before dawn. One lamplit attic-workshop, one brass owl who knows the hour, and three puzzles that come from the story, not from combining everything with everything: find the winding key where Tobin hid it, oil the dry gears, and set the hands to the hour the owl hoots. The owl remembers whether you promised — and whether you kept it.
 
